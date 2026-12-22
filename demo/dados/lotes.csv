@@ -1,0 +1,13 @@
+unidade,item,lote,validade,saldo
+Central,Dipirona 500 mg/mL ampola,FIC-101,2027-02-05,900
+Central,Dipirona 500 mg/mL ampola,FIC-102,2027-09-30,600
+Emergência,Dipirona 500 mg/mL ampola,FIC-103,2027-06-30,400
+UTI,Midazolam 5 mg/mL ampola,FIC-201,2027-01-20,260
+Emergência,Midazolam 5 mg/mL ampola,FIC-202,2027-08-15,120
+Central,Ceftriaxona 1 g frasco,FIC-301,2027-05-31,1500
+Enfermaria,Ceftriaxona 1 g frasco,FIC-302,2027-04-30,200
+Enfermaria,Omeprazol 40 mg frasco,FIC-401,2027-01-31,180
+Central,Omeprazol 40 mg frasco,FIC-402,2027-10-31,300
+UTI,Vancomicina 500 mg frasco,FIC-501,2027-03-10,340
+Enfermaria,Heparina 5.000 UI/mL frasco,FIC-601,2027-02-28,90
+Emergência,Adrenalina 1 mg/mL ampola,FIC-701,2026-12-15,30

@@ -1,0 +1,11 @@
+unidade,item,consumo_diario
+Central,Dipirona 500 mg/mL ampola,12
+Emergência,Dipirona 500 mg/mL ampola,25
+UTI,Midazolam 5 mg/mL ampola,4
+Emergência,Midazolam 5 mg/mL ampola,9
+Central,Ceftriaxona 1 g frasco,14
+Enfermaria,Ceftriaxona 1 g frasco,6
+Enfermaria,Omeprazol 40 mg frasco,2
+Central,Omeprazol 40 mg frasco,10
+UTI,Vancomicina 500 mg frasco,5
+Emergência,Adrenalina 1 mg/mL ampola,3
